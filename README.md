@@ -1,5 +1,7 @@
 # speech2unit
 
+[Dependencies](requirements.txt) · [Speech to units](speech2unit.py) · [Speaker correlation](cal_speaker_correlation.py)
+
 ## Task ASR
 python speech2unit.py --model hubert_layer9_code500 --ds superb --ds_split asr
 python speech2unit.py --model hubert_layer9_code500 --ds superb --ds_split asr --feat_norm
